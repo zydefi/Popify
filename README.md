@@ -1,7 +1,8 @@
 [README.md](https://github.com/user-attachments/files/36879126/README.md)
 # Popify 1.0
 
-Adjust Spotify volume, pause or skip without leaving your game. Popify is a Windows x64 tray app for Spotify Free and Premium. See the cover, track, artist, playback state, elapsed and remaining time, progress and volume in one popup.
+
+Adjust Spotify volume, pause or skip tracks without leaving your game. Popify is a lightweight Windows 10/11 x64 Spotify companion and desktop tray app for Spotify Free and Premium. Control music playback, view album artwork, track titles, artists, playback status, progress, elapsed and remaining time, and volume — all from one convenient popup.
 
 
 <p align="center">
