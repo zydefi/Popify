@@ -12,10 +12,11 @@ Adjust Spotify volume, pause or skip without leaving your game. Popify is a Wind
       alt="DOWNLOAD"
     />
   </a>
-  &nbsp;&nbsp;
+  <br><br><br>
   <a href="https://github.com/zydefi/Popify/releases/download/v1.0/Popify.exe">
-    Download .exe
+    Download popify
   </a>
+  <br><br><br>
 </p>
 
 
