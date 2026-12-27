@@ -3,12 +3,12 @@
 
 Adjust Spotify volume, pause or skip without leaving your game. Popify is a Windows x64 tray app for Spotify Free and Premium. See the cover, track, artist, playback state, elapsed and remaining time, progress and volume in one popup.
 
-![Forest, Forest Blue, Studio, Cassette, Paper and Radar](docs/themes.png)
+![Forest, Forest Blue, Studio, Cassette, Paper and Radar](Popify-1.0-Public-Source/docs/themes.png)
 
 <details>
 <summary>View all 54 themes</summary>
 
-![All 54 built-in themes](docs/all-themes.png)
+![All 54 built-in themes](Popify-1.0-Public-Source/docs/all-themes.png)
 
 </details>
 
@@ -38,11 +38,11 @@ Change the volume step or assign previous track, show popup and copy track detai
 <details>
 <summary>See the editor and settings</summary>
 
-![Layout editor](docs/editor.png)
+![Layout editor](Popify-1.0-Public-Source/docs/editor.png)
 
-![Appearance](docs/appearance.png)
+![Appearance](Popify-1.0-Public-Source/docs/appearance.png)
 
-![Application](docs/application.png)
+![Application](Popify-1.0-Public-Source/docs/application.png)
 
 </details>
 
@@ -50,12 +50,12 @@ Change the volume step or assign previous track, show popup and copy track detai
 
 Popify explains common playback and audio problems and suggests what to try.
 
-![Four example messages](docs/errors.png)
+![Four example messages](Popify-1.0-Public-Source/docs/errors.png)
 
 <details>
 <summary>Performance tips · hover over an outlined exclamation mark in Settings</summary>
 
-![All five performance tips together](docs/performance.png)
+![All five performance tips together](Popify-1.0-Public-Source/docs/performance.png)
 
 </details>
 
